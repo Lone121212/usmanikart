@@ -1,0 +1,12 @@
+{
+  "name": "vrm-viewer-webgl",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "vite build" },
+  "dependencies": {
+    "@pixiv/three-vrm": "3.4.2",
+    "three": "0.170.0"
+  },
+  "devDependencies": { "vite": "6.0.7" }
+}
