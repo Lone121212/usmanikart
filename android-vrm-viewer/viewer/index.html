@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#090b12" />
+  <title>VRM Viewer</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">V</div><div><strong>VRM Viewer</strong><small>3D MODEL INSPECTOR</small></div></div>
+      <button id="openBtn" class="primary"><span>＋</span> Open .VRM</button>
+    </header>
+    <main id="stage">
+      <div id="emptyState"><div class="cube">◇</div><h1>Bring your avatar to life</h1><p>Open a .vrm file and inspect every angle in real-time 3D.</p><button id="emptyOpen" class="primary">Choose VRM model</button></div>
+      <div id="loading" class="hidden"><div class="spinner"></div><span>Loading model…</span></div>
+      <div id="error" class="hidden"></div>
+      <div class="gesture-hint" id="gestureHint">DRAG TO ROTATE <span>·</span> PINCH TO ZOOM</div>
+      <div class="stage-tools"><button id="resetBtn" title="Reset view">↺</button><button id="autoBtn" title="Auto rotate">⟳</button></div>
+    </main>
+    <section class="panel">
+      <div class="model-line"><div><strong id="modelName">No model loaded</strong><small id="modelMeta">VRM 3D model</small></div><span class="status" id="status">READY</span></div>
+      <div class="control-row"><label>BACKGROUND</label><div class="swatches" id="backgrounds"><button data-color="#090b12" class="swatch active" style="--swatch:#090b12"></button><button data-color="#202b42" class="swatch" style="--swatch:#202b42"></button><button data-color="#dce5f2" class="swatch" style="--swatch:#dce5f2"></button><button data-color="#f5e7d5" class="swatch" style="--swatch:#f5e7d5"></button><button data-color="#6b3f91" class="swatch" style="--swatch:#6b3f91"></button><button data-color="#3c7775" class="swatch" style="--swatch:#3c7775"></button></div></div>
+      <div class="control-row"><label>LIGHTING</label><div class="segmented"><button data-light="soft" class="selected">Soft</button><button data-light="studio">Studio</button><button data-light="bright">Bright</button></div></div>
+      <div class="control-row slider-row"><label for="zoom">ZOOM</label><input id="zoom" type="range" min="1" max="8" step="0.1" value="3.2"></div>
+      <div class="footer-note">Original model textures and material colours are preserved.</div>
+    </section>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
